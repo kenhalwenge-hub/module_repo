@@ -1,0 +1,11 @@
+{
+    "OPENAI_API_KEY": "gl-U2FsdGVkX1/e0nQgF3wz2gV7tjL1GZCbQhn+sCgv0fABC+ykCSmhIPVIiFEV840Z",
+    "OPENAI_API_BASE": "https://aibe.mygreatlearning.com/openai/v1",
+
+     "SENDER_EMAIL": "kenneth.halwenge@gmail.com",
+     "GMAIL_APP_PASSWORD": "bwwr ctxg rsug awtg",
+
+     "LANGCHAIN_TRACING_V2": "true",
+     "LANGCHAIN_API_KEY": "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",
+     "LANGCHAIN_PROJECT": "GLAPIKEY"
+}
